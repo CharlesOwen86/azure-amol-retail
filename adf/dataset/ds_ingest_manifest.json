@@ -1,0 +1,28 @@
+{
+  "name": "ds_ingest_manifest",
+  "properties": {
+    "linkedServiceName": {
+      "referenceName": "ls_adls_gen2",
+      "type": "LinkedServiceReference",
+      "parameters": {
+        "storageAccountName": {
+          "type": "Expression",
+          "value": "@pipeline().globalParameters.storageAccountName"
+        }
+      }
+    },
+    "annotations": [
+      "JSON array Lookup reads. Upload data/control/ingest_manifest.json to the parameters container."
+    ],
+    "type": "Json",
+    "typeProperties": {
+      "location": {
+        "type": "AzureBlobFSLocation",
+        "fileSystem": "parameters",
+        "folderPath": "",
+        "fileName": "ingest_manifest.json"
+      }
+    },
+    "schema": {}
+  }
+}

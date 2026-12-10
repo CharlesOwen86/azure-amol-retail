@@ -1,0 +1,50 @@
+# Secrets and local config
+.env
+*.pem
+*.key
+credentials
+.azure/
+*.publishsettings
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.envrc
+
+# Tests / coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Lake products (keep committed samples under data/source)
+data/lake/bronze/**
+!data/lake/bronze/.gitkeep
+data/lake/silver/**
+!data/lake/silver/.gitkeep
+data/lake/gold/**
+!data/lake/gold/.gitkeep
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+node_modules/
+.env.*
+!.env.example
+.vs/
+Debug/
+x64/
+Release/
+*.user
+logs/
+.ipynb_checkpoints/

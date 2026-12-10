@@ -1,0 +1,30 @@
+{
+  "name": "ds_http_csv",
+  "properties": {
+    "linkedServiceName": {
+      "referenceName": "ls_http_github",
+      "type": "LinkedServiceReference"
+    },
+    "parameters": {
+      "relativeUrl": {
+        "type": "string"
+      }
+    },
+    "annotations": [],
+    "type": "DelimitedText",
+    "typeProperties": {
+      "location": {
+        "type": "HttpServerLocation",
+        "relativeUrl": {
+          "type": "Expression",
+          "value": "@dataset().relativeUrl"
+        }
+      },
+      "columnDelimiter": ",",
+      "escapeChar": "\\",
+      "firstRowAsHeader": true,
+      "quoteChar": "\""
+    },
+    "schema": []
+  }
+}

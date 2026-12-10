@@ -1,0 +1,20 @@
+{
+  "name": "ls_adls_gen2",
+  "properties": {
+    "annotations": [
+      "ADLS Gen2 lake. Account name is a parameter. Auth is workspace managed identity — no keys in Git."
+    ],
+    "type": "AzureBlobFS",
+    "parameters": {
+      "storageAccountName": {
+        "type": "string"
+      }
+    },
+    "typeProperties": {
+      "url": {
+        "type": "Expression",
+        "value": "@concat('https://', linkedService().storageAccountName, '.dfs.core.windows.net')"
+      }
+    }
+  }
+}

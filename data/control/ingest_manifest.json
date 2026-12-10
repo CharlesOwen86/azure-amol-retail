@@ -1,0 +1,32 @@
+[
+  {
+    "relative_url": "CharlesOwen86/azure-amol-retail/refs/heads/main/data/source/categories.csv",
+    "local_file": "categories.csv",
+    "bronze_folder": "categories",
+    "bronze_file": "categories.csv"
+  },
+  {
+    "relative_url": "CharlesOwen86/azure-amol-retail/refs/heads/main/data/source/products.csv",
+    "local_file": "products.csv",
+    "bronze_folder": "products",
+    "bronze_file": "products.csv"
+  },
+  {
+    "relative_url": "CharlesOwen86/azure-amol-retail/refs/heads/main/data/source/sales.csv",
+    "local_file": "sales.csv",
+    "bronze_folder": "sales",
+    "bronze_file": "sales.csv"
+  },
+  {
+    "relative_url": "CharlesOwen86/azure-amol-retail/refs/heads/main/data/source/stores.csv",
+    "local_file": "stores.csv",
+    "bronze_folder": "stores",
+    "bronze_file": "stores.csv"
+  },
+  {
+    "relative_url": "CharlesOwen86/azure-amol-retail/refs/heads/main/data/source/warranty.csv",
+    "local_file": "warranty.csv",
+    "bronze_folder": "warranty",
+    "bronze_file": "warranty.csv"
+  }
+]

@@ -1,0 +1,6 @@
+claim_id,claim_date,sale_id,repair_status
+CL-01,2024-03-20,SL-1001,completed
+CL-02,2024-03-28,SL-1002,Pending
+CL-03,2024-04-04,SL-1004,IN PROGRESS
+CL-04,2024-04-12,SL-1006,Rejected
+CL-05,2024-05-02,SL-1011,completed

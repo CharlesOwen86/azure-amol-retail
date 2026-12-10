@@ -1,0 +1,44 @@
+{
+  "name": "ds_bronze_csv",
+  "properties": {
+    "linkedServiceName": {
+      "referenceName": "ls_adls_gen2",
+      "type": "LinkedServiceReference",
+      "parameters": {
+        "storageAccountName": {
+          "type": "Expression",
+          "value": "@pipeline().globalParameters.storageAccountName"
+        }
+      }
+    },
+    "parameters": {
+      "bronzeFolder": {
+        "type": "string"
+      },
+      "bronzeFile": {
+        "type": "string"
+      }
+    },
+    "annotations": [],
+    "type": "DelimitedText",
+    "typeProperties": {
+      "location": {
+        "type": "AzureBlobFSLocation",
+        "fileSystem": "bronze",
+        "folderPath": {
+          "type": "Expression",
+          "value": "@dataset().bronzeFolder"
+        },
+        "fileName": {
+          "type": "Expression",
+          "value": "@dataset().bronzeFile"
+        }
+      },
+      "columnDelimiter": ",",
+      "escapeChar": "\\",
+      "firstRowAsHeader": true,
+      "quoteChar": "\""
+    },
+    "schema": []
+  }
+}
